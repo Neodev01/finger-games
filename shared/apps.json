@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "lightbulb",
+    "name": "Light Bulb",
+    "description": "Flick the bulb on and off. Watch it glow.",
+    "category": "Interactive",
+    "hasWin": false,
+    "icon": "bulb",
+    "color": "#f6c945"
+  },
+  {
+    "slug": "guessing",
+    "name": "Number Guessing",
+    "description": "Guess the secret number from 1 to 100 in 7 tries.",
+    "category": "Logic",
+    "hasWin": true,
+    "icon": "target",
+    "color": "#4f9dff"
+  },
+  {
+    "slug": "game2048",
+    "name": "2048 Lite",
+    "description": "Slide and merge tiles to reach 2048.",
+    "category": "Puzzle",
+    "hasWin": true,
+    "icon": "grid",
+    "color": "#f28c38"
+  },
+  {
+    "slug": "reaction",
+    "name": "Reaction Timer",
+    "description": "Click the moment it turns green. Under 300ms wins.",
+    "category": "Reflex",
+    "hasWin": true,
+    "icon": "bolt",
+    "color": "#25c26e"
+  },
+  {
+    "slug": "memory",
+    "name": "Memory Match",
+    "description": "Flip cards and match every pair before time runs out.",
+    "category": "Memory",
+    "hasWin": true,
+    "icon": "cards",
+    "color": "#a56bff"
+  },
+  {
+    "slug": "tictactoe",
+    "name": "Tic-Tac-Toe",
+    "description": "Classic X and O against a computer opponent.",
+    "category": "Strategy",
+    "hasWin": true,
+    "icon": "hash",
+    "color": "#ff5d8f"
+  },
+  {
+    "slug": "rps",
+    "name": "Rock Paper Scissors",
+    "description": "Best of five against the computer.",
+    "category": "Chance",
+    "hasWin": true,
+    "icon": "hand",
+    "color": "#38c9c9"
+  },
+  {
+    "slug": "simon",
+    "name": "Simon Says",
+    "description": "Repeat the growing color sequence. How far can you get?",
+    "category": "Memory",
+    "hasWin": true,
+    "icon": "dots",
+    "color": "#e3d35b"
+  }
+]
